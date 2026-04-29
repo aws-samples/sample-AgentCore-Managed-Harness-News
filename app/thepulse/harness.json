@@ -1,0 +1,20 @@
+{
+  "name": "thepulse",
+  "model": {
+    "provider": "bedrock",
+    "modelId": "global.anthropic.claude-sonnet-4-6"
+  },
+  "tools": [
+    {
+      "type": "agentcore_browser",
+      "name": "browser"
+    }
+  ],
+  "skills": [],
+  "memory": {
+    "name": "thepulseMemory"
+  },
+  "maxIterations": 75,
+  "timeoutSeconds": 1800,
+  "sessionStoragePath": "/mnt/data"
+}
